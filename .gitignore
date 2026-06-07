@@ -1,0 +1,46 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+
+venv/
+.env/
+
+# Pulumi
+
+Pulumi.*.yaml
+!.Pulumi.yaml
+
+# macOS
+
+.DS_Store
+
+# VSCode
+
+.vscode/
+
+# JetBrains
+
+.idea/
+
+# Logs
+
+*.log
+
+# Terraform
+
+.terraform/
+
+# Kubernetes
+
+kubeconfig
+
+# Misc
+
+*.swp
+*.swo

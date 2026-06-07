@@ -1,0 +1,6 @@
+name: aks-guestbook-monitoring
+
+runtime:
+  name: python
+
+description: AKS Guestbook Monitoring Stack
